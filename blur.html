@@ -1,0 +1,290 @@
+<html>
+
+    <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" 
+    content="width=device-width, initial-scale=1.0">
+    <title>Hilfe</title>
+    <link rel="stylesheet" href="blur-font.css">
+    <style>
+          
+        .typeanimation{
+        font-family:BlurMed;
+        font-size: 300px;
+        width: 100%;
+        text-align: center;
+        letter-spacing: 0.1em; 
+        position: fixed;
+        left: 50%;
+        top: 50%;
+        transform: translate(-50%, -50%);
+        line-height: 0.6;
+        mix-blend-mode: overlay;
+        }
+        .type1{
+        animation: type1 1.3s infinite ease-in-out;}
+        .type2{
+        animation: type2 0.5s infinite ease-in-out;
+        }
+        .type3{
+        animation: type3 1.5s infinite ease-in-out;
+        }
+        .type4{
+        animation: type4 0.3s infinite ease-in-out;
+        }
+        .type5{
+        animation: type5 1.6s infinite ease-in-out;
+        }
+        .type6{
+        animation: type6 0.8s infinite ease-in-out;
+        }
+
+        @keyframes type1 {
+            0% { 
+                font-family:BlurMed;
+            filter: blur(10px);
+
+            }
+            25% { 
+                font-family:BlurBol;
+                        filter: blur(5px);
+
+            }
+            50% { 
+                font-family:BlurMed;
+                        filter: blur(10px);
+
+            }
+            75% { 
+                font-family:BlurLig;
+                        filter: blur(15px);
+
+            }
+            100% { 
+                font-family:BlurMed;
+                
+            }
+            
+        }
+        @keyframes type2 {
+            0% { 
+                font-family:BlurMed;
+            filter: blur(10px);
+
+            }
+            25% { 
+                font-family:BlurLig;
+                        filter: blur(5px);
+
+            }
+            50% { 
+                font-family:BlurMed;
+                        filter: blur(10px);
+            }
+            75% { 
+                font-family:BlurBol;
+                        filter: blur(15px);
+
+            }
+            100% { 
+                font-family:BlurMed;
+                
+            }
+            
+        }
+        @keyframes type3 {
+            0% { 
+                font-family:BlurMed;
+            filter: blur(10px);
+
+            }
+            25% { 
+                font-family:BlurLig;
+                        filter: blur(15px);
+
+            }
+            50% { 
+                font-family:BlurMed;
+                        filter: blur(10px);
+
+            }
+            75% { 
+                font-family:BlurBol;
+                        filter: blur(5px);
+
+            }
+            100% { 
+                font-family:BlurLig;
+                filter: blur(15px);
+            }
+            
+        }
+        @keyframes type4 {
+            0% { 
+                font-family:BlurMed;
+            filter: blur(10px);
+
+            }
+            25% { 
+                font-family:BlurBol;
+                        filter: blur(5px);
+
+            }
+            50% { 
+                font-family:BlurMed;
+                        filter: blur(10px);
+
+            }
+            75% { 
+                font-family:BlurLig;
+                        filter: blur(15px);
+
+            }
+            100% { 
+                font-family:BlurMed;
+                
+            }
+            
+        }
+        @keyframes type5 {
+            0% { 
+                font-family:BlurMed;
+            filter: blur(10px);
+
+            }
+            25% { 
+                font-family:BlurLig;
+                        filter: blur(15px);
+                
+
+            }
+            50% { 
+                font-family:BlurMed;
+                        filter: blur(10px);
+
+            }
+            75% { 
+                font-family:BlurBol;
+                        filter: blur(5px);
+
+            }
+            100% { 
+                font-family:BlurMed;
+                
+            }
+            
+        }
+        @keyframes type6 {
+            0% { 
+                font-family:BlurMed;
+            filter: blur(10px);
+
+            }
+            25% { 
+                font-family:BlurBol;
+                        filter: blur(5px);
+
+            }
+            50% { 
+                font-family:BlurMed;
+                        filter: blur(10px);
+
+            }
+            75% { 
+                font-family:BlurLig;
+                        filter: blur(15px);
+
+            }
+            100% { 
+                font-family:BlurMed;
+                
+            }
+            
+        }
+
+        
+       .idgaf{
+        font-family:BlurMed;
+       } 
+       .idk{
+        font-family: BlurBol;
+
+       }
+       .idc{
+        font-family: BlurLig;
+       }
+
+       #help {
+        position: fixed;
+        inset: 0;
+        z-index: 1;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 0.15em;
+        padding: 0.2em;
+        font-size: clamp(4rem, 18vw, 300px);
+        mix-blend-mode: color-dodge;
+        color: fuchsia;
+        filter: blur(10px);
+        pointer-events: none;
+       }
+       #emo {
+        position: relative;
+        width: 25%;
+        margin: 2rem auto;
+        transform: scaleX(4);
+        transform-origin: center;
+        text-align: center;
+        font-size: clamp(0.75rem, 1.5vw, 1.25rem);
+        line-height: 1.5;
+        overflow-wrap: break-word;
+        top:1%;
+       }
+       #emo1 {
+        position: fixed;
+        width: 100%;
+        bottom: 1%;
+        text-align: center;
+        }
+       
+       #emo1 a {
+        color: inherit;
+        display: inline-block;
+        transform: scaleX(4);
+        transform-origin: center;
+        }
+       
+       
+        
+       
+       
+       
+    
+    </style>
+    </head>
+    <body>
+         
+        
+            <div class="typeanimation">
+                <span class="type1">F</span><span class="type2">F</span>
+                <br>
+                <span class="type3">B</span><span class="type4">L</span><span class="type5">U</span><span class="type6">R</span>
+            </div>
+        
+        
+        <div class="idc" id="emo"> 
+            Ellies Keyframe dillemma :(<br>
+            Ich sitze in der Regio und catche meine verbindung nicht,<br> 
+            ich will doch nur nachhause zu meinen friendzz in hmb #sadgirllifestyle >.< 
+        </div>
+        <nav class="idgaf" id="emo1">
+            <a href="abc.html">#getblured oder so</a>
+        </nav>
+        <div id="help" aria-hidden="true">
+            <span class="idk">IDGAF</span>
+            <span class="idgaf">IDK</span>
+            <span class="idc">IDC</span>
+        </div>
+    </body>

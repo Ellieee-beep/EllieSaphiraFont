@@ -1,0 +1,46 @@
+ .blur{font-family: blurB;}
+    .ebg{font-family: EB extraBold;
+         }
+
+    #blur1{
+        position: absolute;
+        font-size: 300px;
+        top:40px;
+        color: black;
+    }
+    #ebg1{
+        position: absolute;
+        font-size: 300px;
+        color:blueviolet;
+        mix-blend-mode: difference;
+        filter: url(#distortion);
+    }
+
+    .ebg2{
+        position: absolute;
+        top: 300px;
+        font-size: 40px;
+        word-spacing: 550px;
+        color:blueviolet;
+    }
+
+    .x{
+        font-family: blurB;
+        position: absolute;
+        top: 270px; left:400px;
+        font-size: 75px;
+        color:rgb(0, 0, 0);
+    }
+
+    
+
+    @font-face {
+        font-family: blurB;
+        src: url(BlurBol.woff)}
+
+     @font-face {
+        font-family: ebB;
+        src: url(EBGaramond-ExtraBold.woff)}
+
+
+

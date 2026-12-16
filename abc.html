@@ -1,0 +1,125 @@
+
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hilfe</title>
+
+    <link rel="stylesheet" href="blur-font.css">
+
+    <style>
+        /* Variablen für die aktuelle Cursorposition */
+        :root {
+            --x: -1000px; /* Cursor-X-Position */
+            --y: -1000px; /* Cursor-Y-Position */
+        }
+
+        .idgaf {
+            font-family: BlurMed;
+        }
+
+        .idk {
+            font-family: BlurBol;
+        }
+
+        .idc {
+            font-family: BlurLig;
+        }
+
+        #Alpha1, #Alpha2, #Alpha3 {
+            text-align: center;
+            font-size: 100px;
+        }
+
+        body {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            margin: 0;
+        }
+
+        /* Blur über dem gesamten Viewport */
+        #blur {
+            position: fixed; /* Bleibt am Viewport fixiert */
+            inset: 0; /* Dehnt das Overlay über alle vier Viewport-Ränder aus */
+            z-index: 9999; /* Liegt über allen anderen Elementen */
+            pointer-events: none;
+            /* Das Overlay fängt keine Mausereignisse ab.
+               Links und andere Elemente bleiben dadurch bedienbar. */
+            /* Erzeugt den eigentlichen Blur-Effekt */
+            backdrop-filter: blur(15px);
+            -webkit-backdrop-filter: blur(15px); /* Safari braucht extra unterstützung */
+
+            /* Aussparung folgt dem Cursor */
+            /* Die Maske bestimmt, wo der Blur sichtbar ist.
+               Schwarz = Overlay sichtbar (Blur aktiv)
+               Transparent = Overlay unsichtbar (scharf)
+            */
+
+-webkit-mask-image: radial-gradient(
+    circle 150px at var(--x) var(--y),   /* Kreis mit Radius um den Cursor */
+
+    transparent 0,  /* Direkt am Cursor: vollständig transparent */
+    transparent 40px,  /* Bis 40px Radius bleibt alles scharf */
+    rgba(0,0,0,0.05) 55px, /* Bei 55px beginnt der weichere Übergang, dann weitere Abstufungen */
+    rgba(0,0,0,0.15) 80px,
+    rgba(0,0,0,0.4) 130px,
+    black 250px /* Ab 250px ist das Overlay vollständig sichtbar */
+);
+
+mask-image: radial-gradient(
+    circle 150px at var(--x) var(--y),
+    transparent 0,
+    transparent 40px,
+    rgba(0,0,0,0.05) 55px,
+    rgba(0,0,0,0.15) 80px,
+    rgba(0,0,0,0.4) 130px,
+    black 250px
+);
+            
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="idc" id="Alpha1">
+        Aa Bb Cc Dd Ee Ff Gg Hh Ii Jj Kk Ll Mm Nn Oo Pp Qq Rr Ss Tt Uu Vv Ww Xx Yy Zz
+    </div>
+
+    <div class="idgaf" id="Alpha2">
+        Aa Bb Cc Dd Ee Ff Gg Hh Ii Jj Kk Ll Mm Nn Oo Pp Qq Rr Ss Tt Uu Vv Ww Xx Yy Zz
+    </div>
+
+    <div class="idk" id="Alpha3">
+        Aa Bb Cc Dd Ee Ff Gg Hh Ii Jj Kk Ll Mm Nn Oo Pp Qq Rr Ss Tt Uu Vv Ww Xx Yy Zz
+    </div>
+<!--
+        Diese leere Div ist die Blur-Ebene.
+        Sie liegt über dem gesamten Inhalt.
+        Der Cursorbereich wird durch die Maske ausgespart.
+    -->
+    <div id="blur" aria-hidden="true"></div>
+
+    <script>
+         /* Reagiert auf jede Bewegung des Mauszeigers */
+        document.addEventListener("pointermove", (e) => {
+
+            /* Speichert die horizontale Cursorposition
+               als CSS-Variable --x */
+            document.documentElement.style.setProperty(
+                "--x", e.clientX + "px"
+            );
+
+            /* Speichert die vertikale Cursorposition
+               als CSS-Variable --y */
+            document.documentElement.style.setProperty(
+                "--y", e.clientY + "px"
+            );
+
+        });
+
+    </script>
+
+</body>
+</html>

@@ -1,0 +1,14 @@
+@font-face {
+    font-family:BlurMed;
+    src: url(schriftarten/BlurMed.woff)
+}
+
+@font-face {
+    font-family:BlurLig;
+    src: url(schriftarten/BlurLig.woff)
+}
+
+@font-face {
+    font-family:BlurBol;
+    src: url(schriftarten/BlurBol.woff)
+}

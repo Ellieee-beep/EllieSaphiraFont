@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<head>
+
+</head>
+<link rel="stylesheet" href="style.css">
+
+<style>
+
+   
+
+</style>
+
+<body>
+
+<div>
+    <div class="difference">
+        <p class="blur" id="blur1">BLUR</p>
+        <p class="ebg" id="ebg1">BLUR</p>
+        <p class="x">x</p>
+        <p class="ebg2">EB Garamond</p>
+    </div>
+    <div>
+        
+    </div>
+
+</div>
+
+
+
+<svg width="0" height="0">
+  <filter id="distortion">
+
+    <!-- 1. Rauschen erzeugen -->
+    <feTurbulence
+      type="turbulence"
+      baseFrequency="0.01 0.1"
+      numOctaves="3"
+      result="noise"
+    />
+
+    <!-- 2. Schrift leicht weichzeichnen -->
+    <feGaussianBlur
+      in="SourceGraphic"
+      stdDeviation="1"
+      result="blur"
+    />
+
+    <!-- 3. Schrift anhand des Rauschens verschieben -->
+    <feDisplacementMap
+      in="blur"
+      in2="noise"
+      scale="35"
+      xChannelSelector="R"
+      yChannelSelector="G"
+    />
+
+  </filter>
+</svg>
+
+
+</body>
